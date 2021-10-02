@@ -1,0 +1,25 @@
+# Projeto Annotation Sniffer (JavaParser)
+Laboratório de Engenharia de Software 2021Q3
+
+
+## Horários das Reuniões Síncronas em equipe:
+- Terça-feira: 19:00-21:00
+- Sexta-feira: 18:00-19:00
+- Sexta-feira: 21:00-22:00
+
+## Horários de disponibilidade individual:
+*Bruno Sanches Rodrigues*
+- Sexta-feita: 19:00-21:00
+- Sábado: 16:00-18:00
+
+*Claudio Quessada Cabello*
+
+
+*Felipe Mandu Pereira*
+
+
+*Maik Henrique dos Santos Pereira*
+
+
+*Rafael Akio Shishito Matos*
+
