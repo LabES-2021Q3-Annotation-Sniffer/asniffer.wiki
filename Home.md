@@ -19,6 +19,8 @@ Laboratório de Engenharia de Software 2021Q3
 
 
 *Maik Henrique dos Santos Pereira*
+- Segunda-feira: 06:00-08:00
+- Sábado: 06:00-08:00
 
 
 *Rafael Akio Shishito Matos*
