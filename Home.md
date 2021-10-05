@@ -18,8 +18,8 @@ Laboratório de Engenharia de Software 2021Q3
 [*Felipe Mandu Pereira*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Felipe-Mandu-Pereira)
 
 *Maik Henrique dos Santos Pereira*
+- Domingo: 06:00-08:00
 - Segunda-feira: 06:00-08:00
-- Sábado: 06:00-08:00
 
 
 *Rafael Akio Shishito Matos*
