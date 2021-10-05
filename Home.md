@@ -15,7 +15,7 @@ Laboratório de Engenharia de Software 2021Q3
 *Claudio Quessada Cabello*
 
 
-*Felipe Mandu Pereira*
+[*Felipe Mandu Pereira*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Felipe-Mandu-Pereira)
 
 
 *Maik Henrique dos Santos Pereira*
