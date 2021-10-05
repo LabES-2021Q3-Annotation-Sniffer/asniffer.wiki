@@ -12,11 +12,10 @@ Laboratório de Engenharia de Software 2021Q3
 - Sexta-feita: 19:00-21:00
 - Sábado: 16:00-18:00
 
-*Claudio Quessada Cabello*
-
+[*Claudio Quessada Cabello*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Claudio-Quessada-Cabello)
+- Segunda a Quinta: 18:00 - 22:00
 
 [*Felipe Mandu Pereira*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Felipe-Mandu-Pereira)
-
 
 *Maik Henrique dos Santos Pereira*
 - Segunda-feira: 06:00-08:00
