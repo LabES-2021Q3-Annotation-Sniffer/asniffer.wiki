@@ -23,4 +23,4 @@ Laboratório de Engenharia de Software 2021Q3
 
 
 *Rafael Akio Shishito Matos*
-
+Segunda a Sexta: 19:00-21:00
