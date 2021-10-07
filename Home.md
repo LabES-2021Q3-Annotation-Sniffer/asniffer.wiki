@@ -9,13 +9,17 @@ Laboratório de Engenharia de Software 2021Q3
 
 ## Horários de disponibilidade individual:
 [*Bruno Sanches Rodrigues*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/BrunoRodrigues)
-- Sexta-feita: 19:00-21:00
+- Sexta-feira: 19:00-21:00
 - Sábado: 16:00-18:00
 
 [*Claudio Quessada Cabello*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Claudio-Quessada-Cabello)
 - Segunda a Quinta: 18:00 - 22:00
 
 [*Felipe Mandu Pereira*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Felipe-Mandu-Pereira)
+- Terça-feira: 19:00-21:00
+- Quinta-feira: 19:00-21:00
+- Sábado: 10:00-14:00
+- Domingo: 20:00-22:00 
 
 [*Maik Henrique dos Santos Pereira*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Maik-Henrique)
 - Domingo: 06:00-08:00
