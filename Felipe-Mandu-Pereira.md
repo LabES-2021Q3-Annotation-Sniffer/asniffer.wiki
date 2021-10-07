@@ -2,15 +2,16 @@
 
 RA: 11201720168
 
-Horários individuais:
+> ### Horários individuais:
 
-Terça-feira: 19:00-21:00
+> Terça-feira: 19:00-21:00
 
-Quinta-feira: 19:00-21:00
+> Quinta-feira: 19:00-21:00
 
-Sábado: 10:00-14:00
+> Sábado: 10:00-14:00
 
-Domingo: 20:00-22:00
+> Domingo: 20:00-22:00
+
 
 
 ***
