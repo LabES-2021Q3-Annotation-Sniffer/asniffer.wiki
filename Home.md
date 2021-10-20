@@ -4,8 +4,7 @@ Laboratório de Engenharia de Software 2021Q3
 
 ## Horários das Reuniões Síncronas em equipe:
 - Terça-feira: 19:00-21:00
-- Sexta-feira: 18:00-19:00
-- Sexta-feira: 21:00-22:00
+- Quarta-feira: 19:00-21:00
 
 ## Horários de disponibilidade individual:
 [*Bruno Sanches Rodrigues*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/BrunoRodrigues)
