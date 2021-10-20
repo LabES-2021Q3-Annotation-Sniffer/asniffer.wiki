@@ -19,3 +19,23 @@ RA: 11201720168
 
 
 # Ciclo 1:
+* Estudo do code base para entendimento da estrutura do projeto.
+* Estudo do Elipse JDT de modo a compreender seu funcionamento.
+* Auxílio na troca de motor nas sessões de MOBs.
+* Levantamento e correção de bugs do novo motor.
+
+***
+
+Durante o primeiro ciclo a equipe deveria atacar [4 issues definidas no wiki da equipe](https://github.com/orgs/LabES-2021Q3-Annotation-Sniffer/projects/1)
+* definir um motor para realizar o parse do projetos.
+* reimplementar as métricas de AC e de LOC usando o motor escolhido.
+* criar um report json.
+
+A equipe consegui já no primeiro ciclo realizar as atividades propostas e além disso, já realizar toda transição do asniffer para o motor escolhido (javaparser). O que permitiu uma reavaliação do escopo inicial e a definição para um escopo mais ambicioso para o próximo ciclo.
+
+Para o ciclo dois ficou definido o estudo de bugs que atualmente existem no asniffer, suas resoluções e um estudo de refatoração e integração com a branch principal do asniffer  
+
+
+***
+
+# Ciclo 2:
