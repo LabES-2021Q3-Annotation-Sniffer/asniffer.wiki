@@ -26,5 +26,5 @@ Laboratório de Engenharia de Software 2021Q3
 - Segunda-feira: 06:00-08:00
 
 
-*Rafael Akio Shishito Matos*
+[*Rafael Akio Shishito Matos*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Rafael-Akio-Shishito-Matos)
 - Segunda a Sexta: 19:00-21:00
