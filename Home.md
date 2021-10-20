@@ -1,6 +1,8 @@
 # Projeto Annotation Sniffer (JavaParser)
 Laboratório de Engenharia de Software 2021Q3
 
+## Kanban
+[*Troca de Motor*](https://github.com/orgs/LabES-2021Q3-Annotation-Sniffer/projects/1)
 
 ## Horários das Reuniões Síncronas em equipe:
 - Terça-feira: 19:00-21:00
