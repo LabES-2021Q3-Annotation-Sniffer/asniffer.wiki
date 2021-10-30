@@ -6,3 +6,9 @@ Ciclo 1:
  - Auxílio na troca de motor nas sessões de MOBs.
  - Levantamento e correção de bugs do novo motor.
 
+Ciclo 2:
+-
+
+ - Atuação nas issues #5, #6 e #13 durante as sessões de mob.
+ - Atuação nas issues #7 e #11 de forma individual.
+ - Os temas das issues foram correção de bugs, ajustes em acordo com o motor jparser e ajustes na configuração da pipeline do Github Actions.
