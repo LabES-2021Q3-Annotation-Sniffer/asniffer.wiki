@@ -21,7 +21,6 @@ Laboratório de Engenharia de Software 2021Q3
 [*Felipe Mandu Pereira*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Felipe-Mandu-Pereira)
 - Terça-feira: 19:00-21:00
 - Quinta-feira: 19:00-21:00
-- Sábado: 10:00-14:00
 - Domingo: 20:00-22:00 
 
 [*Maik Henrique dos Santos Pereira*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/Maik-Henrique)
