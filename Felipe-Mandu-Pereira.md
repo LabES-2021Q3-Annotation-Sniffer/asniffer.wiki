@@ -43,3 +43,21 @@ Para o ciclo dois ficou definido o estudo de bugs que atualmente existem no asni
 ***
 
 # Ciclo 2:
+* Otimização para melhor utilização de memória na jvm.
+* Issue #5 Refactoring of test code to support constructor specification.
+* Issue #6 Differentiate constructor from method
+* Issue #13 Some annotaions are being placed in wrong schemas.
+
+***
+
+Durante o segundo ciclo a equipe deveria atacar alguns bugs descritos no [kanban](https://github.com/orgs/LabES-2021Q3-Annotation-Sniffer/projects/1) e preparar a master do fork para integração com a master do projeto original
+
+Durante o primeiro ciclo foi encontrado um problema passível de otimização que seria relevante para criar métricas de grande projetos como o spring-framework. Foi realizada na [entrega] (https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/commit/7f0ee215d264085bc42ee01188c3b1820376a4cc), não houve issue criada para esta questão. 
+
+Além disso, foram atacados os bugs que @phillima @pomba123 apontaram em uma reunião que apresentava as entregas do primeiro ciclo e próximos passos.
+
+Nesta semana, enquanto atacávamos as issues #5 #6 #13, algumas issues foram resolvidas pelo próprio Phyllipe na master asniffer no metaisbeta. Exemplos: [Para evitarmos todos NPE](https://github.com/metaisbeta/asniffer/commit/85df4a7f54b328b1bb1e62c31b7544d99b9d59ba), [substituição de string hardcoded nos métodos por constantes](https://github.com/metaisbeta/asniffer/commit/f20b92d2a6581846b231bd18aa71908da4c7bcaa]. 
+
+Atualmente o modo de integração entre os projetos mudou. Buscamos manter a master sincronizada com a master da metaisbeta, desenvolvemos em branchs no asniffer da organização e fazermos pull request para nossa master, facilitando assim que a master asniffer da metaisbeta faça um merge de nossas alterações. 
+
+***
