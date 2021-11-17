@@ -10,6 +10,13 @@ Laboratório de Engenharia de Software 2021Q3
 - Terça-feira: 19:00-21:00
 - Quarta-feira: 19:00-21:00
 
+## Períodos dos Ciclos
+ - Ciclo 1: 04/10 - 17/10
+ - Ciclo 2: 18/10 - 31/10
+ - Ciclo 3: 01/11 - 14/11
+ - Ciclo 4: 15/11 - 28/11
+ - Ciclo 5: 29/11 - 05/12 (ciclo final)
+
 ## Horários de disponibilidade individual:
 [*Bruno Sanches Rodrigues*](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/wiki/BrunoRodrigues)
 - Sexta-feira: 19:00-21:00
