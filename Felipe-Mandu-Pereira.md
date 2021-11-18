@@ -61,3 +61,13 @@ Nesta semana, enquanto atacávamos as issues #5 #6 #13, algumas issues foram res
 Atualmente o modo de integração entre os projetos mudou. Buscamos manter a master sincronizada com a master da metaisbeta, desenvolvemos em branchs no asniffer da organização e fazermos pull request para nossa master, facilitando assim que a master asniffer da metaisbeta faça um merge de nossas alterações. 
 
 ***
+
+# Ciclo 3:
+* Atuação nas issues #24, #22, #21 e #12 durante as sessões de mob.
+* O tema das issues foi correção de bugs.
+
+***
+
+Neste ciclo atacamos principalmente bugs que foram encontrados na utilização do asniffer pelo avisualizer e causavam instabilidade no uso so software. As conversas sobre os bugs, tanto a identificação quanto busca por possíveis soluções, foram realizadas em suas maioria de maneira assincrona pela equipe, com uma atuação através de mob programmings nas terças e quartas.
+
+***
