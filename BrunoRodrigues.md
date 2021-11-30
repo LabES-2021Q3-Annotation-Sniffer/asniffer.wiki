@@ -17,3 +17,4 @@ Ciclo 3:
 
 Ciclo 4:
 -
+ - Implementação de glossário para imports com wildcard(*) [#27](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/issues/27).
