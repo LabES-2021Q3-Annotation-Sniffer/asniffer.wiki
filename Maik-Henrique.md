@@ -18,3 +18,10 @@ Ciclo 3:
 
  - Atuação nas issues #24, #22, #21 e #12 durante as sessões de mob.
  - O tema das issues foi correção de bugs.
+
+
+Ciclo 4:
+-
+
+ - Atuação nas issues #27 e #16, #21  durante as sessões de mob.
+ - O tema das issues foi a implementação de um glossário para tratamento de unnamed imports e melhoria na nomenclatura de métodos em acordo com a sua implementação.
