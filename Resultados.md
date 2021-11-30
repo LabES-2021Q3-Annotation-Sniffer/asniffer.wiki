@@ -37,10 +37,14 @@
 * Publicação no Maven Central Repository
 * Satisfação dos objetivos do cliente
 * Melhorias de Performance
- 
+
+<center> 
+
 Projeto        | Tempo de Execução JDT | Pico de Memória JDT | Tempo de Execução JP | Pico de Memória JP |
 -------------- | --------------------- | ------------------- | -------------------- | ------------------ |
 spring-boot    | --------------------- | ------------------- | -------------------- | ------------------ |
 hibernate      | --------------------- | ------------------- | -------------------- | ------------------ |
 guj            | 00:00:26.18           | 348 MB              | 00:00:03.96          | 252 MB             |
 elastic-search | --------------------- | ------------------- | -------------------- | ------------------ |
+
+</center>
