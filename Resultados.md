@@ -17,19 +17,29 @@
 * Definição da nova tecnologia para o motor do projeto.
 * Estudo do code base para entendimento da estrutura do projeto.
 * Testes e troca do motor antigo (JDT) para o novo (JavaParser).
+* Dificuldades na comunicação interna e com o cliente.
+* Dificuldades de encaixar os horários das mobs.
 
 ### Ciclo 2: 18/10 - 31/10
 * Otimização para melhor utilização de memória na jvm.
 * Paralelização do processamento dos arquivos.
 * Correção de bugs.
 * Substituição de strings hard-coded para enums.
+* Principais pull requests: [#18](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/pull/18), [#19](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/pull/19)
+* Classificação de issues por tipo.
+* Participação mais ativa na definição de issues junto com o cliente.
 
 ### Ciclo 3: 01/11 - 14/11
 * Correção de bugs detectados através do AnnotationVisualizer.
+* Principais pull requests: [#20](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/pull/20), [#23](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/pull/23), [#26](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/pull/26)
+* Divisão das issues por ciclo passou a ser mais organizada.
+* Classificação de issues por prioridade.
+* Práticas de TDD reforçadas.
 
 ### Ciclo 4: 15/11 - 01/12
 * Implementação de feature nova: glossário para tratar imports com wildcard.
 * Limpeza e melhoria de legibilidade do código.
+* Principais pull requests: [#31](https://github.com/LabES-2021Q3-Annotation-Sniffer/asniffer/pull/31)
 
 ## Resultados
 * 19 Issues Resolvidas
