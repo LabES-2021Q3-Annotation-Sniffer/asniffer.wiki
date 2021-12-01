@@ -69,3 +69,12 @@ Atualmente o modo de integração entre os projetos mudou. Buscamos manter a mas
 Neste ciclo atacamos principalmente bugs que foram encontrados na utilização do asniffer pelo avisualizer e causavam instabilidade no uso so software. As conversas sobre os bugs, tanto a identificação quanto busca por possíveis soluções, foram realizadas em suas maioria de maneira assincrona pela equipe, com uma atuação através de mob programmings nas terças e quartas.
 
 ***
+
+# Ciclo 4:
+
+* Atuação nas issues #27 e #16, #21 durante as sessões de mob.
+
+***
+
+O tema das issues foi a implementação de um glossário para tratamento de unnamed imports e melhoria na nomenclatura de métodos em acordo com a sua implementação.
+
