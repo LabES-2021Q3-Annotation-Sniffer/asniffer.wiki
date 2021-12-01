@@ -42,9 +42,9 @@
 
 Projeto        | Tempo de Execução JDT | Pico de Memória JDT | Tempo de Execução JP | Pico de Memória JP |
 -------------- |         :-:           |         :-:         |         :-:          |        :-:         |
-spring-boot    |    00:00:24:39        | 4.169 MB            | 00:00:00:29          | 274 MB             |
-hibernate-orm  |    00:00:14:13        | 4.620 MB            | 00:00:00:38          | 594 MB             |
-guj            |    00:00:26.18        | 348 MB              | 00:00:03.96          | 252 MB             |
-elastic-search |    00:02:26:13        | 6.769 MB            | 00:00:01:20          | 974 MB             |
+spring-boot    |       00:24:39        | 4.169 MB            | 00:00:29             | 274 MB             |
+hibernate-orm  |       00:14:13        | 4.620 MB            | 00:00:38             | 594 MB             |
+guj            |       00:26.18        | 348 MB              | 00:03.96             | 252 MB             |
+elastic-search |       02:26:13        | 6.769 MB            | 00:01:20             | 974 MB             |
 
 </div>
