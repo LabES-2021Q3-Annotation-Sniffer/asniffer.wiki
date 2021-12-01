@@ -38,5 +38,6 @@ Laboratório de Engenharia de Software 2021Q3
 - Segunda a Sexta: 19:00-21:00
 
 ## Retrospectivas
-[Ciclos 1-2](https://metroretro.io/board/LBVGODQK55NG)
-[Ciclos 3-4](https://metroretro.io/board/LB1XGZRM5FT4)
+[Ciclos 1-2](https://metroretro.io/board/LBVGODQK55NG)  
+~~[Ciclos 3-4](https://metroretro.io/board/LB1XGZRM5FT4)~~*
+Devido à apresentação final, e conversas e auto-avaliações decorrentes da mesma, não foi identificada a necessidade de realizar a retrospectiva dos ciclos 3-4 formalmente.
