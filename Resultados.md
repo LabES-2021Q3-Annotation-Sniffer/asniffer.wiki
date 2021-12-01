@@ -44,7 +44,7 @@ Projeto        | Tempo de Execução JDT | Pico de Memória JDT | Tempo de Execu
 -------------- |         :-:           |         :-:         |         :-:          |        :-:         |
 spring-boot    |       00:24:39        | 4.169 MB            | 00:00:29             | 274 MB             |
 hibernate-orm  |       00:14:13        | 4.620 MB            | 00:00:38             | 594 MB             |
-guj            |       00:26.18        | 348 MB              | 00:00:03             | 252 MB             |
+guj            |       00:00:26        | 348 MB              | 00:00:03             | 252 MB             |
 elastic-search |       02:26:13        | 6.769 MB            | 00:01:20             | 974 MB             |
 
 </div>
